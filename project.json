@@ -1,0 +1,19 @@
+{
+  "overview": "Classic Snake game (साप वाला गेम) — arrow-key controlled snake that grows by eating food, with score tracking and high score persistence.",
+  "features": [
+    "Classic snake gameplay on a 20×20 grid",
+    "Arrow key and WASD controls",
+    "Score tracking with high score saved across sessions",
+    "Game over on wall or self collision",
+    "Start and restart screen"
+  ],
+  "category": "game",
+  "tags": [
+    "snake",
+    "game",
+    "arcade",
+    "hindi",
+    "classic"
+  ],
+  "last_updated": "2026-04-19T02:26:42.990Z"
+}
